@@ -1,0 +1,6 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="e-Falconry">
+  <path d="M20 45C20 45 35 30 55 25C75 20 85 30 85 30L65 40L80 50L45 75L50 55L35 60L20 45Z" fill="#d97706" fill-opacity="0.15"/>
+  <path d="M20 45C20 45 35 30 55 25C75 20 85 30 85 30M85 30L65 40M65 40L80 50M80 50L45 75M45 75L50 55M50 55L35 60M35 60L20 45" stroke="#0f1b2d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="58" cy="35" r="2.5" fill="#0f1b2d"/>
+  <path d="M85 30L78 35" stroke="#0f1b2d" stroke-width="5" stroke-linecap="round"/>
+</svg>
