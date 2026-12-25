@@ -5,7 +5,7 @@ The e-Falconry website: a general AI implementation company, with a landing page
 - `/` home: who we help (government, small businesses, online businesses) and how we work
 - `/government/` cities, counties and their departments
 - `/small-business/` local businesses with small teams
-- Online business page: next
+- `/online-business/` stores and brands that sell online
 
 Plain static HTML and one stylesheet (`assets/site.css`). No build step, no scripts, no external fonts.
 `robots.txt`, `sitemap.xml` and `llms.txt` keep the site readable by search engines and AI agents;
