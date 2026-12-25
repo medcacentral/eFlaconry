@@ -8,3 +8,4 @@ Contact: hello@efalconry.com
 
 - [Home](https://efalconry.com/): who we help and how we work
 - [Government](https://efalconry.com/government/): apps, software and AI tools for cities, counties and their departments (clerk's office, permits and planning, public works, parks and recreation, finance and purchasing, human resources and communications)
+- [Small businesses](https://efalconry.com/small-business/): apps, software and AI tools for local businesses with small teams (bookings and scheduling, quotes, invoices and payments, customer questions and follow-ups, supplies and stock, staff checklists, licence and permit reminders)
