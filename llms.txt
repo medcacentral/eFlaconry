@@ -1,0 +1,10 @@
+# e-Falconry
+
+> e-Falconry builds apps, software and AI tools that save organizations time and money. Tools sort, check and draft; a person on the customer's team makes every decision. Work starts with a small fixed-price pilot, measured against the customer's own numbers.
+
+Contact: hello@efalconry.com
+
+## Pages
+
+- [Home](https://efalconry.com/): who we help and how we work
+- [Government](https://efalconry.com/government/): apps, software and AI tools for cities, counties and their departments (clerk's office, permits and planning, public works, parks and recreation, finance and purchasing, human resources and communications)

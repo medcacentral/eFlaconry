@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# efalconry.com
 
-# Run and deploy your AI Studio app
+The e-Falconry website: a general AI implementation company, with a landing page per type of customer.
 
-This contains everything you need to run your app locally.
+- `/` home: who we help (government, small businesses, online businesses) and how we work
+- `/government/` cities, counties and their departments
+- Small business and online business pages: next
 
-View your app in AI Studio: https://ai.studio/apps/drive/1zfeoB3VMFwyJp6RYsGegqGSDIIWtDRwD
+Plain static HTML and one stylesheet (`assets/site.css`). No build step, no scripts, no external fonts.
+`robots.txt`, `sitemap.xml` and `llms.txt` keep the site readable by search engines and AI agents;
+add every new page to both `sitemap.xml` and `llms.txt`.
 
-## Run Locally
+## Preview
 
-**Prerequisites:**  Node.js
+    python3 -m http.server 8000
 
+then open http://localhost:8000/.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Publish
+
+The folder is the site; upload it as-is to any static host. For Cloudflare Pages:
+
+    npx wrangler pages deploy . --project-name efalconry
+
+## Rules for the copy
+
+- No AI provider or model names.
+- No invented clients, testimonials, numbers or certifications. Add them only when they are real.
